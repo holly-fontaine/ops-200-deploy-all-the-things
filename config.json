@@ -1,7 +1,14 @@
 {
-  "first_app": "",
-  "change_calculator": "",
-  "mortgage_calculator": "",
-  "top_spots": "",
-  "vstda": ""
+  "astro-weight-calculator": "https://astro-weight-calculator-theta.vercel.app",
+  "change-calculator": "https://web102-change-calculator-psi.vercel.app",
+  "san-diego-top-spots": "https://web-102-san-diego-top-spots.vercel.app",
+  "mortgage-calculator": "https://react-100-mortgage-calculator-eta.vercel.app",
+  "react-change-calculator": "https://react-100-change-calculator-seven.vercel.app",
+  "react-top-spots": "https://react-100-san-diego-top-spots.vercel.app",
+  "react-vstda": "https://react-100-vstda-five.vercel.app",
+  "hackathon": "https://react-100-hackathon-pi.vercel.app",
+  "express-server": "https://node-101-express-server.onrender.com",
+  "movie-finder": "https://node-101-movie-finder-data.onrender.com",
+  "log-all-the-things": "https://node-101-log-all-the-things.onrender.com",
+  "node-vstda": "https://node-101-vstda.onrender.com"
 }
